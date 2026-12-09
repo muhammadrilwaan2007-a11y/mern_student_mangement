@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EVENT HANDLING</title>
+</head>
+<body>
+    <h3> LUFFY</h3>
+    <h3> ZORO</h3>
+    <button id ="but">PRESS HERE(.)</button>
+    <style>body{background-color: black}
+        h3{color: white}
+    </style>
+</body>
+<script>
+    const button=document.getElementById("but")
+    button.addEventListener("click", () => {
+        alert("YOKOSO  WATASHI NO SOUL SOCIETY")
+        let el=document.querySelectorAll("h3")
+        for(let i=0;i<el.length;i++)
+    {
+        el[i].style.color="purple"
+
+    }
+        
+    })
+</script>
+</html>
