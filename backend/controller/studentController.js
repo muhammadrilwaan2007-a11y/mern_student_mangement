@@ -246,10 +246,13 @@ export const loginStudent = async (req, res, next) => {
             }
         );
 
+        // Cookie configuration for development, Jest and production
+        const isProduction = process.env.NODE_ENV === "production";
+
         res.cookie("token", token, {
             httpOnly: true,
-            secure: true,
-            sameSite: "none",
+            secure: isProduction,
+            sameSite: isProduction ? "none" : "lax",
             maxAge: 24 * 60 * 60 * 1000,
             path: "/"
         });
@@ -309,10 +312,12 @@ export const getCurrentStudent = async (req, res, next) => {
 
 // LOGOUT STUDENT
 export const logoutStudent = (req, res) => {
+    const isProduction = process.env.NODE_ENV === "production";
+
     res.clearCookie("token", {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
-        sameSite: "strict",
+        secure: isProduction,
+        sameSite: isProduction ? "none" : "lax",
         path: "/"
     });
 

@@ -222,3 +222,36 @@
 {"level":"info","message":"API response","method":"GET","statusCode":404,"timestamp":"2026-12-08T10:20:24.409Z","url":"/api/students/6b17d9e7e3c3f273925a12a4"}
 {"level":"info","message":"Server running on port 5000","timestamp":"2026-12-09T06:22:44.057Z"}
 {"level":"info","message":"Socket.IO authentication enabled","timestamp":"2026-12-09T06:22:44.062Z"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"POST","timestamp":"2026-12-11T05:02:32.095Z","url":"/api/students/login"}
+{"level":"info","message":"Student logged in successfully","studentId":"6b17c5f73f5685b348939ab5","timestamp":"2026-12-11T05:02:32.977Z"}
+{"level":"info","message":"API response","method":"POST","statusCode":200,"timestamp":"2026-12-11T05:02:32.985Z","url":"/api/students/login"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:02:33.011Z","url":"/api/students/me"}
+{"level":"info","message":"API response","method":"GET","statusCode":401,"timestamp":"2026-12-11T05:02:33.017Z","url":"/api/students/me"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"POST","timestamp":"2026-12-11T05:09:06.109Z","url":"/api/students/login"}
+{"level":"info","message":"Student logged in successfully","studentId":"6b17c5f73f5685b348939ab5","timestamp":"2026-12-11T05:09:06.692Z"}
+{"level":"info","message":"API response","method":"POST","statusCode":200,"timestamp":"2026-12-11T05:09:06.694Z","url":"/api/students/login"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:09:06.707Z","url":"/api/students/me"}
+{"level":"info","message":"API response","method":"GET","statusCode":401,"timestamp":"2026-12-11T05:09:06.708Z","url":"/api/students/me"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"POST","timestamp":"2026-12-11T05:10:44.315Z","url":"/api/students/login"}
+{"level":"info","message":"Student logged in successfully","studentId":"6b17c5f73f5685b348939ab5","timestamp":"2026-12-11T05:10:44.846Z"}
+{"level":"info","message":"API response","method":"POST","statusCode":200,"timestamp":"2026-12-11T05:10:44.848Z","url":"/api/students/login"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:10:44.861Z","url":"/api/students/me"}
+{"level":"info","message":"API response","method":"GET","statusCode":200,"timestamp":"2026-12-11T05:10:44.959Z","url":"/api/students/me"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"POST","timestamp":"2026-12-11T05:10:45.006Z","url":"/api/students"}
+{"level":"info","message":"Student added","studentId":"6b1b85d52f0eed5af22542d3","timestamp":"2026-12-11T05:10:45.232Z"}
+{"level":"info","message":"API response","method":"POST","statusCode":201,"timestamp":"2026-12-11T05:10:45.233Z","url":"/api/students"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:10:45.253Z","url":"/api/students"}
+{"level":"info","message":"ALL STUDENTS FETCHED SUCCESSFULLY","timestamp":"2026-12-11T05:10:45.335Z"}
+{"level":"info","message":"API response","method":"GET","statusCode":200,"timestamp":"2026-12-11T05:10:45.337Z","url":"/api/students"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:10:45.352Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"level":"info","message":"API response","method":"GET","statusCode":200,"timestamp":"2026-12-11T05:10:45.427Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"PUT","timestamp":"2026-12-11T05:10:45.446Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"level":"info","message":"Student updated","studentId":"6b1b85d52f0eed5af22542d3","timestamp":"2026-12-11T05:10:45.533Z"}
+{"level":"info","message":"API response","method":"PUT","statusCode":200,"timestamp":"2026-12-11T05:10:45.533Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:10:45.551Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"level":"info","message":"API response","method":"GET","statusCode":200,"timestamp":"2026-12-11T05:10:45.628Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"DELETE","timestamp":"2026-12-11T05:10:45.636Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"level":"info","message":"Student deleted","studentId":"6b1b85d52f0eed5af22542d3","timestamp":"2026-12-11T05:10:45.716Z"}
+{"level":"info","message":"API response","method":"DELETE","statusCode":200,"timestamp":"2026-12-11T05:10:45.717Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-11T05:10:45.741Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}
+{"level":"info","message":"API response","method":"GET","statusCode":404,"timestamp":"2026-12-11T05:10:45.806Z","url":"/api/students/6b1b85d52f0eed5af22542d3"}

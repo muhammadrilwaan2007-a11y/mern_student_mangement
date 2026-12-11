@@ -40,7 +40,9 @@ beforeAll(async () => {
             password: process.env.TEST_PASSWORD
         });
 
-    console.log("LOGIN STATUS:", login.status);
+   console.log("LOGIN STATUS:", login.status);
+console.log("LOGIN RESPONSE:", login.body);
+console.log("TEST EMAIL:", process.env.TEST_EMAIL);
 
     expect(login.status).toBe(200);
 
