@@ -1,12 +1,12 @@
-name: StudentManagement CI
+name: PulseWorks AI CI
 
 on:
   push:
     branches:
       - main
   pull_request:
-    branches:
-      - main  
+    branches:  
+      - main
 
 jobs:
   frontend-build:
@@ -15,25 +15,54 @@ jobs:
 
     defaults:
       run:
-        working-directory: ./frontend
+        working-directory: my-app
+    steps:
+      - name: Get project code
+        uses: actions/checkout@v4
 
-frontend-build:
-  steps:
-    - name: Get Projet Code
-      uses: actions/checkout@v4
+      - name: Setup Node.js 
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: my-app/package-lock.json
 
-    - name: Setup Node.js
-      uses: actions/setup-node@v4 
-      with:
-        node-version: 22
-        cache: npm 
-        cache-dependency-path: ./frontend/package-lock.json
+      - name: Install frontend packages
+        run: npm ci
 
-    - name: Install frontend dependencies
-      run: npm ci
+      - name: Build frontend
+        run: npm run build
+        env:
+          VITE_API_URL : https://mern-student-mangement-1.onrender.com
+          VITE_SOCKET_URL : https://mern-student-mangement-1.onrender.com
+  # 2. Backend tests
+  backend-test:
+    name: Backend Tests
+    runs-on: ubuntu-latest
 
-    - name: Build frontend
-      run: npm run build  
-      env:
-        VITE_API_URL: https://mern-student-mangement-1.onrender.com/
-        VITE_SOCKET_URL: https://mern-student-mangement-1.onrender.com/
+    needs: frontend-build
+
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Get project code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install backend packages
+        run: npm ci
+
+      - name: Run backend tests
+        run: npm test
+        env:
+          MONGO_URI: ${{ secrets.MONGO_URI }}
+          JWT_SECRET: ${{ secrets.JWT_SECRET }}
+          NODE_ENV: test
