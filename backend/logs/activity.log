@@ -220,3 +220,5 @@
 {"level":"info","message":"API response","method":"DELETE","statusCode":200,"timestamp":"2026-12-08T10:20:24.304Z","url":"/api/students/6b17d9e7e3c3f273925a12a4"}
 {"ip":"127.0.0.1","level":"info","message":"Incoming API request","method":"GET","timestamp":"2026-12-08T10:20:24.333Z","url":"/api/students/6b17d9e7e3c3f273925a12a4"}
 {"level":"info","message":"API response","method":"GET","statusCode":404,"timestamp":"2026-12-08T10:20:24.409Z","url":"/api/students/6b17d9e7e3c3f273925a12a4"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-09T06:22:44.057Z"}
+{"level":"info","message":"Socket.IO authentication enabled","timestamp":"2026-12-09T06:22:44.062Z"}
