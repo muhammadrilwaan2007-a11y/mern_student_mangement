@@ -1,7 +1,9 @@
 
-const API_URL = "http://localhost:5001/api/documents";
+const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5001";
 
-// Upload PDF to backend
+const API_URL = `${BASE_URL.replace(/\/$/, "")}/api/documents`;
+
+// Upload PDF
 export const uploadPDF = async (file) => {
     const formData = new FormData();
     formData.append("file", file);
@@ -20,7 +22,7 @@ export const uploadPDF = async (file) => {
     return data;
 };
 
-// Ask a question about uploaded PDF
+// Ask questions
 export const askPDFQuestion = async (question, documentId) => {
     const response = await fetch(`${API_URL}/ask`, {
         method: "POST",
